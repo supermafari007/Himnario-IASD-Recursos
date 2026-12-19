@@ -102,3 +102,10 @@ Linux 2.2.1 incorpora Himnos adicionales 2.0.1 mediante [media-manifest-linux-2.
 macOS Intel y Apple Silicon 2.2.1 incorpora Himnos adicionales 2.0.1 mediante [su canal específico](media-manifest-macos-2.2.1.json), con favoritos, listas mixtas, recientes e instrumentales de clubes. Se reconoce el paquete anterior 1.0 y se ofrece su actualización; los clientes anteriores conservan su canal compatible.
 
 Windows Legacy 2.2.1 utiliza [su canal específico](media-manifest-windows-legacy-2.2.1.json), con Himnos adicionales 2.0.1, favoritos, listas mixtas, recientes e instrumentales sincronizados de los tres clubes. Sus cuatro componentes se limitan a letras y música. Los clientes Legacy anteriores conservan sus canales compatibles.
+
+---
+
+## Créditos y aviso sobre el material
+
+- **Obra original y producción musical:** Los 613 himnos del Himnario Adventista, sus letras, diseños base y grabaciones cantadas/instrumentales corresponden a sus respectivos autores, compositores y titulares de derechos, incluida la **Asociación Casa Editora Sudamericana (ACES)** y el **Departamento de Música de la Universidad Adventista del Plata (UAP)**. Los himnos nacionales y de clubes (Aventureros, Conquistadores y Guías Mayores) pertenecen a sus respectivos titulares e instituciones.
+- **Proyecto comunitario independiente:** Este repositorio no está afiliado ni respaldado oficialmente por la Iglesia Adventista del Séptimo Día ni por sus editoriales. Para términos de uso, avisos de terceros y contacto ante solicitudes de titulares de derechos, consulta [LICENSE.md](https://github.com/supermafari007/Himnario-IASD-Actualizaciones/blob/main/LICENSE.md).
